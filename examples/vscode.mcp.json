@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "happywan": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@runapi.ai/happywan-mcp"
+      ]
+    }
+  }
+}
